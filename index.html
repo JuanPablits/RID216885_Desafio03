@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Board de Tarefas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="board-container">
+        
+        <header class="app-header">
+            <h1>Board de tarefas</h1>
+        </header>
+
+        <form id="formAdicionar" class="adicionar-tarefa">
+            <input type="text" id="nomeTarefa" placeholder="Nome da tarefa" required>
+            <input type="text" id="etiquetaTarefa" placeholder="Etiqueta">
+            <button id="btnAdicionar" type="submit" aria-label="Adicionar">+</button>
+        </form>
+
+        <ul id="listaDeTarefas" class="lista-de-tarefas">
+            </ul>
+
+        <footer class="contador-concluidas" id="contadorConcluidas">
+            </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
